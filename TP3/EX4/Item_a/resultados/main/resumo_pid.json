@@ -1,0 +1,34 @@
+{
+  "melhor_sintonia": "Conservador",
+  "ganhos": [
+    0.2,
+    0.0,
+    0.08
+  ],
+  "episodios": [
+    {
+      "episodio": 1,
+      "passos": 200,
+      "desvio_medio_abs_m": 0.007279123732857784,
+      "desvio_max_abs_m": 0.6500000000000004,
+      "desvio_padrao_m": 0.05258703118182588,
+      "colisao": false
+    },
+    {
+      "episodio": 2,
+      "passos": 200,
+      "desvio_medio_abs_m": 0.007279123732857784,
+      "desvio_max_abs_m": 0.6500000000000004,
+      "desvio_padrao_m": 0.05258703118182588,
+      "colisao": false
+    },
+    {
+      "episodio": 3,
+      "passos": 200,
+      "desvio_medio_abs_m": 0.007279123732857784,
+      "desvio_max_abs_m": 0.6500000000000004,
+      "desvio_padrao_m": 0.05258703118182588,
+      "colisao": false
+    }
+  ]
+}

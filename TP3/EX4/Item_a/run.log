@@ -1,0 +1,13 @@
+Conservador        | MAE=0.0073 | max=0.6500 | std=0.0526
+Intermediario      | MAE=1.6188 | max=3.2145 | std=1.5174
+Mais_responsivo    | MAE=1.4523 | max=3.0314 | std=1.3543
+Grafico salvo: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\TP3\EX4\Item_a\resultados\main\resposta_pid_tres_sintonias.png
+Melhores ganhos selecionados: Conservador (0.2, 0.0, 0.08)
+
+Episodio | passos | medio abs. | max abs. | desvio padrao
+       1 |    200 | 0.0073 | 0.6500 | 0.0526
+       2 |    200 | 0.0073 | 0.6500 | 0.0526
+       3 |    200 | 0.0073 | 0.6500 | 0.0526
+CSV salvo: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\TP3\EX4\Item_a\resultados\main\metricas_3_episodios.csv
+TP3 EX4 Item A concluido em: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\TP3\EX4\Item_a\resultados\main
+TP3 EX4 Item A concluido em: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\TP3\EX4\Item_a\resultados\main

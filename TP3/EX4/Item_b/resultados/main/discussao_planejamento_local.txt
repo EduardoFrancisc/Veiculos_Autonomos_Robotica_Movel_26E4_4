@@ -1,0 +1,1 @@
+O planejamento local por spline nao prevê movimentos de outros agentes. Em trafego denso, um veiculo pode interceptar a trajetoria planejada, causando colisao ou saida de pista. A ausencia de predicao temporal limita a seguranca e exige replanejamento frequente e sensores robustos.

@@ -1,0 +1,9 @@
+# Ambiente recomendado: Python 3.11 (Windows/Linux)
+metadrive-simulator==0.4.3
+numpy>=1.26,<2
+opencv-python>=4.8,<5
+tensorflow>=2.16,<2.20
+matplotlib>=3.8
+Pillow>=10
+imageio>=2.34
+pandas>=2.1

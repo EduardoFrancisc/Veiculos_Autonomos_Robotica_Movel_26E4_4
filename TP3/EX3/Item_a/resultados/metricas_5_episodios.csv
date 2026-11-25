@@ -1,0 +1,16 @@
+politica,nome_politica,episodio,semente,distancia_m,colisoes,permanencia_faixa,passos,chegou_destino,velocidade_media_kmh,motivo_termino
+aleatoria,Politica Aleatoria,1,500,6.55,0,1.0,500,False,0.7,Limite de passos
+aleatoria,Politica Aleatoria,2,501,6.71,0,1.0,500,False,0.65,Limite de passos
+aleatoria,Politica Aleatoria,3,502,5.93,0,1.0,500,False,0.58,Limite de passos
+aleatoria,Politica Aleatoria,4,503,6.14,0,1.0,500,False,0.64,Limite de passos
+aleatoria,Politica Aleatoria,5,504,6.81,0,1.0,500,False,0.66,Limite de passos
+perito,Agente Perito (Expert),1,500,441.59,1,1.0,452,True,35.16,Destino alcancado
+perito,Agente Perito (Expert),2,501,429.95,0,1.0,500,False,30.94,Limite de passos
+perito,Agente Perito (Expert),3,502,448.65,0,1.0,500,False,32.29,Limite de passos
+perito,Agente Perito (Expert),4,503,422.79,0,1.0,500,False,30.43,Limite de passos
+perito,Agente Perito (Expert),5,504,361.91,0,1.0,401,True,32.48,Destino alcancado
+bc,Behavioral Cloning (CNN Ex 1b),1,500,17.08,0,1.0,59,False,10.35,Fora da pista
+bc,Behavioral Cloning (CNN Ex 1b),2,501,17.11,0,1.0,61,False,10.03,Fora da pista
+bc,Behavioral Cloning (CNN Ex 1b),3,502,17.23,0,1.0,62,False,9.94,Fora da pista
+bc,Behavioral Cloning (CNN Ex 1b),4,503,3.63,0,1.0,28,False,4.6,Fora da pista
+bc,Behavioral Cloning (CNN Ex 1b),5,504,17.1,0,1.0,61,False,10.02,Fora da pista

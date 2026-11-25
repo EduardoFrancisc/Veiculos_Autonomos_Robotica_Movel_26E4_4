@@ -1,0 +1,3 @@
+fase,distancia_media_m,distancia_std_m,colisoes_media,permanencia_faixa_media,permanencia_faixa_std,passos_medio,sucesso_pct
+Antes do DAgger (Treino em Retas),15.129999999999999,0.14159802258506268,0.0,1.0,0.0,68.6,0.0
+Apos DAgger (Correcoes em Curvas),6.01,0.19183326093250871,0.0,1.0,0.0,24.0,0.0

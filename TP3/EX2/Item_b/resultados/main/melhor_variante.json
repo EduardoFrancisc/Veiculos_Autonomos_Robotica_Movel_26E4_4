@@ -1,0 +1,5 @@
+{
+  "variante": "baseline",
+  "dropout": false,
+  "batchnorm": false
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "num": 1,
+    "name": "inspecao_ambiente",
+    "title": "Inspecionar ambiente Python",
+    "concept": "Identificar dependências e versões antes da aula.",
+    "file": "01_inspecao_ambiente.py"
+  },
+  {
+    "num": 2,
+    "name": "contar_classes",
+    "title": "Contar imagens por classe",
+    "concept": "Validar a presença das 5 categorias nos 3 splits.",
+    "file": "02_contar_classes.py"
+  },
+  {
+    "num": 3,
+    "name": "visualizar_categorias",
+    "title": "Visualizar as cinco categorias",
+    "concept": "Inspecionar uma imagem de cada classe.",
+    "file": "03_visualizar_categorias.py"
+  },
+  {
+    "num": 4,
+    "name": "distribuicao_classes",
+    "title": "Histograma de classes",
+    "concept": "Mostrar o equilíbrio entre as cinco classes no dataset.",
+    "file": "04_distribuicao_classes.py"
+  },
+  {
+    "num": 5,
+    "name": "dimensoes_imagens",
+    "title": "Examinar resoluções das imagens",
+    "concept": "Verificar dimensões RGB e canais.",
+    "file": "05_dimensoes_imagens.py"
+  },
+  {
+    "num": 6,
+    "name": "normalizacao_pixels",
+    "title": "Normalizar pixels para 0–1",
+    "concept": "Entender a transformação de uint8 para float32.",
+    "file": "06_normalizacao_pixels.py"
+  },
+  {
+    "num": 7,
+    "name": "espelhamento_horizontal",
+    "title": "Espelhar imagens",
+    "concept": "Explorar quando o flip pode preservar o rótulo de cena.",
+    "file": "07_espelhamento_horizontal.py"
+  },
+  {
+    "num": 8,
+    "name": "brilho_e_contraste",
+    "title": "Aumentar brilho e contraste",
+    "concept": "Demonstrar perturbações fotométricas controladas.",
+    "file": "08_brilho_e_contraste.py"
+  },
+  {
+    "num": 9,
+    "name": "histograma_luminancia",
+    "title": "Histograma de luminância",
+    "concept": "Relacionar distribuição de pixels a mudanças de iluminação.",
+    "file": "09_histograma_luminancia.py"
+  },
+  {
+    "num": 10,
+    "name": "auditoria_duplicatas",
+    "title": "Auditar duplicatas exatas",
+    "concept": "Verificar risco de vazamento por arquivos idênticos.",
+    "file": "10_auditoria_duplicatas.py"
+  },
+  {
+    "num": 11,
+    "name": "splits_estruturados",
+    "title": "Verificar divisão treino/validação/teste",
+    "concept": "Conferir que as proporções e classes existem.",
+    "file": "11_splits_estruturados.py"
+  },
+  {
+    "num": 12,
+    "name": "baseline_maioria",
+    "title": "Baseline por classe majoritária",
+    "concept": "Calcular a acurácia de um classificador trivial.",
+    "file": "12_baseline_maioria.py"
+  },
+  {
+    "num": 13,
+    "name": "softmax_probabilidades",
+    "title": "Interpretar o Softmax de cinco saídas",
+    "concept": "Entender a soma 1 das probabilidades de classe.",
+    "file": "13_softmax_probabilidades.py"
+  },
+  {
+    "num": 14,
+    "name": "entropia_cruzada",
+    "title": "Calcular a cross-entropy manualmente",
+    "concept": "Compreender a penalização de probabilidades erradas.",
+    "file": "14_entropia_cruzada.py"
+  },
+  {
+    "num": 15,
+    "name": "definir_cnn",
+    "title": "Construir CNN de três blocos",
+    "concept": "Conhecer a arquitetura base fixa do experimento.",
+    "file": "15_definir_cnn.py"
+  },
+  {
+    "num": 16,
+    "name": "cnn_baseline",
+    "title": "Treinar CNN sem regularização",
+    "concept": "Estabelecer referência experimental com 5 épocas didáticas.",
+    "file": "16_cnn_baseline.py",
+    "body_override": "model,h,_,_,test=quick_train(epochs=5)\nprint('Acurácia final de teste:',model.evaluate(test,verbose=0)[1])\n"
+  },
+  {
+    "num": 17,
+    "name": "cnn_dropout",
+    "title": "Treinar CNN com Dropout 0.5",
+    "concept": "Isolar regularização por desligamento aleatório.",
+    "file": "17_cnn_dropout.py",
+    "body_override": "model,h,_,_,test=quick_train(dropout=True,epochs=5)\nprint('Teste com Dropout:',model.evaluate(test,verbose=0)[1])\n"
+  },
+  {
+    "num": 18,
+    "name": "cnn_batchnorm",
+    "title": "Treinar CNN com BatchNormalization",
+    "concept": "Estudar normalização dentro dos blocos convolucionais.",
+    "file": "18_cnn_batchnorm.py",
+    "body_override": "model,h,_,_,test=quick_train(batchnorm=True,epochs=5)\nprint('Teste com BN:',model.evaluate(test,verbose=0)[1])\n"
+  },
+  {
+    "num": 19,
+    "name": "cnn_combinada",
+    "title": "Treinar CNN com Dropout + BatchNorm",
+    "concept": "Explorar possível interação entre as técnicas.",
+    "file": "19_cnn_combinada.py",
+    "body_override": "model,h,_,_,test=quick_train(dropout=True,batchnorm=True,epochs=5)\nprint('Teste combinado:',model.evaluate(test,verbose=0)[1])\n"
+  },
+  {
+    "num": 20,
+    "name": "camadas_dropout",
+    "title": "Observar Dropout treino vs inferência",
+    "concept": "Verificar diferença entre treinamento e previsão.",
+    "file": "20_camadas_dropout.py"
+  },
+  {
+    "num": 21,
+    "name": "batchnorm_estatisticas",
+    "title": "BatchNorm e estatísticas do lote",
+    "concept": "Comparar média e desvio após normalização durante treinamento.",
+    "file": "21_batchnorm_estatisticas.py"
+  },
+  {
+    "num": 22,
+    "name": "earlystopping",
+    "title": "Configurar EarlyStopping",
+    "concept": "Monitorar perda de validação para interromper treino.",
+    "file": "22_earlystopping.py",
+    "body_override": "cb=tf.keras.callbacks.EarlyStopping(monitor='val_loss',patience=2,restore_best_weights=True)\nmodel,h,_,_,_=quick_train(epochs=9,callbacks=[cb])\nprint('Épocas executadas:',len(h.history['loss']))\n"
+  },
+  {
+    "num": 23,
+    "name": "curvas_treino_validacao",
+    "title": "Traçar curvas de treino e validação",
+    "concept": "Detectar sinais de overfitting e underfitting.",
+    "file": "23_curvas_treino_validacao.py",
+    "body_override": "model,h,_,_,_=quick_train(epochs=6)\nplt.plot(h.history['loss'],label='treino')\nplt.plot(h.history['val_loss'],label='validação')\nplt.legend();plt.xlabel('Época');plt.ylabel('Cross-entropy');plt.grid(alpha=.25)\nplt.tight_layout();plt.savefig(OUT/'curvas.png');plt.close()\n"
+  },
+  {
+    "num": 24,
+    "name": "gap_generalizacao",
+    "title": "Calcular o gap de generalização",
+    "concept": "Comparar acurácias na mesma época.",
+    "file": "24_gap_generalizacao.py"
+  },
+  {
+    "num": 25,
+    "name": "matriz_confusao",
+    "title": "Calcular matriz de confusão",
+    "concept": "Identificar classes frequentemente confundidas pela CNN.",
+    "file": "25_matriz_confusao.py",
+    "body_override": "model,h,_,_,test=quick_train(epochs=5)\ny_true=np.concatenate([y.numpy() for _,y in test]);p=model.predict(test,verbose=0).argmax(axis=1)\ncm=confusion_matrix(y_true,p,labels=np.arange(5))\nConfusionMatrixDisplay(cm,display_labels=CLASSES).plot(cmap='Blues',xticks_rotation=30)\nplt.tight_layout();plt.savefig(OUT/'matriz_confusao.png',dpi=160);plt.close()\nprint(cm)\n"
+  },
+  {
+    "num": 26,
+    "name": "f1_macro",
+    "title": "Calcular macro-F1 por classe",
+    "concept": "Complementar acurácia com medida por categoria.",
+    "file": "26_f1_macro.py"
+  },
+  {
+    "num": 27,
+    "name": "inferencia_imagem",
+    "title": "Classificar uma imagem do teste",
+    "concept": "Executar predição após treinamento independente.",
+    "file": "27_inferencia_imagem.py",
+    "body_override": "model,h,_,_,test=quick_train(epochs=5)\np=next((DATA/'test'/'intersection').glob('*.jpg'))\nwith Image.open(p) as im:arr=np.asarray(im.convert('RGB').resize((128,96)),dtype=np.uint8)\nprob=model.predict(arr[None],verbose=0)[0]\nfor name,val in zip(CLASSES,prob):print(f'{name}: {val:.3f}')\nprint('Predição:',CLASSES[int(prob.argmax())])\n"
+  },
+  {
+    "num": 28,
+    "name": "lr_exponencial_grafico",
+    "title": "Visualizar decay exponencial",
+    "concept": "Entender redução multiplicativa por época.",
+    "file": "28_lr_exponencial_grafico.py"
+  },
+  {
+    "num": 29,
+    "name": "lr_plateau_simulacao",
+    "title": "Entender ReduceLROnPlateau",
+    "concept": "Simular a reação de LR à estagnação na validação.",
+    "file": "29_lr_plateau_simulacao.py"
+  },
+  {
+    "num": 30,
+    "name": "cosine_decay_grafico",
+    "title": "Visualizar CosineDecayRestarts",
+    "concept": "Demonstrar reinícios quentes e amplitude decrescente.",
+    "file": "30_cosine_decay_grafico.py"
+  },
+  {
+    "num": 31,
+    "name": "comparar_schedules_graficos",
+    "title": "Comparar três schedules de LR",
+    "concept": "Sobrepor curvas conceituais com parâmetros documentados.",
+    "file": "31_comparar_schedules_graficos.py"
+  },
+  {
+    "num": 32,
+    "name": "comparar_tempos_inferencia",
+    "title": "Medir latência de inferência",
+    "concept": "Comparar lotes individuais e batches na mesma CNN.",
+    "file": "32_comparar_tempos_inferencia.py",
+    "body_override": "model,h,_,_,_=quick_train(epochs=3)\nX=np.random.default_rng(42).integers(0,256,(32,96,128,3),dtype=np.uint8)\nmodel.predict(X[:1],verbose=0)\nfor n in (1,8,32):\n    start=time.perf_counter();model.predict(X[:n],verbose=0)\n    ms=(time.perf_counter()-start)*1000\n    print(f'Batch={n}, total={ms:.1f} ms, por imagem={ms/n:.1f} ms')\n"
+  },
+  {
+    "num": 33,
+    "name": "estabilidade_sementes",
+    "title": "Comparar seeds e reprodutibilidade",
+    "concept": "Mostrar que a seed influencia inicialização e experimento.",
+    "file": "33_estabilidade_sementes.py"
+  },
+  {
+    "num": 34,
+    "name": "ablation_item_a_30epocas",
+    "title": "Experimento completo Item A",
+    "concept": "Treinar quatro variantes por até 30 épocas com EarlyStopping.",
+    "file": "34_ablation_item_a_30epocas.py",
+    "body_override": "execute_ablation(epochs=30,plot=True)\n"
+  },
+  {
+    "num": 35,
+    "name": "schedulers_item_b_30epocas",
+    "title": "Experimento completo Item B",
+    "concept": "Comparar três schedules em 30 épocas sobre melhor variante.",
+    "file": "35_schedulers_item_b_30epocas.py",
+    "body_override": "\n# Independência: caso não haja seleção gravada, executa o Item A internamente.\nsource=ROOT/'resultados'/'35_ablation_item_a_30epocas'/'melhor_variante.json'\nif source.exists():\n    best=json.loads(source.read_text(encoding='utf-8'))\n    print('Seleção do Item A já existente:',best['variante'])\nelse:\n    print('Sem resultado prévio: executando ablação de 30 épocas neste próprio código.')\n    execute_ablation(epochs=30,plot=False)\n    best=json.loads((OUT/'melhor_variante.json').read_text(encoding='utf-8'))\nexecute_schedulers(bool(best['dropout']),bool(best['batchnorm']),epochs=30)\n"
+  },
+  {
+    "num": 36,
+    "name": "relatorio_integrado",
+    "title": "Gerar relatório completo Items A + B",
+    "concept": "Executar ablação e schedules com resultados armazenados juntos.",
+    "file": "36_relatorio_integrado.py",
+    "body_override": "\nbest,_=execute_ablation(epochs=30,plot=True)\ndrop,bn=VARIANTS[best]\nexecute_schedulers(drop,bn,epochs=30)\nprint('Relatório pronto na pasta',OUT)\n"
+  }
+]

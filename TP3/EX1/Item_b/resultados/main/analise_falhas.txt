@@ -1,0 +1,1 @@
+Os maiores erros concentram-se nas faixas de steering de maior magnitude (curvas acentuadas), onde o dataset e menos representativo e a rede tende a subestimar o comando. Frames com sombra forte ou baixa visibilidade tambem aparecem entre os piores casos.

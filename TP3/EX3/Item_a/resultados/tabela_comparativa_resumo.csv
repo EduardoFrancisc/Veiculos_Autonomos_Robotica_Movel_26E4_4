@@ -1,0 +1,4 @@
+politica,nome_politica,distancia_media_m,distancia_std_m,colisoes_media,permanencia_faixa_media,permanencia_faixa_std,passos_medio,taxa_sucesso_pct
+aleatoria,Politica Aleatoria,6.428,0.377915334433521,0.0,1.0,0.0,500.0,0.0
+bc,Behavioral Cloning (CNN Ex 1b),14.430000000000001,6.037669252286018,0.0,1.0,0.0,54.2,0.0
+perito,Agente Perito (Expert),420.97799999999995,34.50870498874159,0.2,1.0,0.0,470.6,40.0

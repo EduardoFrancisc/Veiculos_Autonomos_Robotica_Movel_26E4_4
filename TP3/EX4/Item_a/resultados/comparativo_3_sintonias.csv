@@ -1,0 +1,4 @@
+configuracao,Kp,Ki,Kd,mae_m,desvio_max_m,desvio_padrao_m,escore_desempenho,descricao
+Conservador,0.2,0.0,0.08,0.0073,0.65,0.0526,0.0477,"Kp baixo, sem integrador (Ki=0), amortecimento suave. Resposta sem sobressinal mas lenta."
+Intermediário,0.38,0.004,0.2,1.6188,3.2145,1.5174,2.0071,Balanço ideal entre convergência e estabilidade. Termo integral leve elimina erro de regime.
+Mais Responsivo,0.58,0.006,0.27,1.4523,3.0314,1.3543,1.807,"Kp elevado para correção rápida do erro inicial, com Kd aumentado para amortecer oscilações."

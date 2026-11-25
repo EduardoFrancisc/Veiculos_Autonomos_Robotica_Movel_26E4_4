@@ -1,0 +1,15 @@
+{
+  "metricas": {
+    "tempo_manobra_s": 24.0,
+    "desvio_maximo_m": 9.236022108240578,
+    "colisao": 0,
+    "passos_fora_pista": 0,
+    "infracoes": 0,
+    "concluiu": 0
+  },
+  "faixa_alvo": [
+    "0",
+    "1",
+    2
+  ]
+}

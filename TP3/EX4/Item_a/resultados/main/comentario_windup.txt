@@ -1,0 +1,1 @@
+Wind-up integral: quando o atuador satura e o erro permanece, o termo integral acumula valor excessivo, causando overshoot e recuperacao lenta. Prevencao: limitar a saida (output_limits), usar anti-windup (clamping ou back-calculation), limitar o termo integral e reduzir Ki.

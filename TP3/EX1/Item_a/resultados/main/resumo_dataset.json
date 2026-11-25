@@ -1,0 +1,8 @@
+{
+  "total": 2500,
+  "treino": 1750,
+  "validacao": 375,
+  "teste": 375,
+  "treino_balanceado": 378,
+  "amostras_por_bin": 42
+}

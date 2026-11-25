@@ -1,0 +1,49 @@
+Dataset carregado: 2500 amostras
+Treino: 1750 (70.0%)
+Validacao: 375 (15.0%)
+Teste: 375 (15.0%)
+Epoch 1/30
+24/24 - 12s - 482ms/step - loss: 0.5793 - mae: 0.5808 - val_loss: 0.1015 - val_mae: 0.2143 - learning_rate: 0.0010
+Epoch 2/30
+24/24 - 8s - 330ms/step - loss: 0.3780 - mae: 0.4935 - val_loss: 0.1317 - val_mae: 0.2826 - learning_rate: 0.0010
+Epoch 3/30
+24/24 - 9s - 356ms/step - loss: 0.3468 - mae: 0.4799 - val_loss: 0.1675 - val_mae: 0.3352 - learning_rate: 0.0010
+Epoch 4/30
+24/24 - 8s - 351ms/step - loss: 0.3541 - mae: 0.4778 - val_loss: 0.1462 - val_mae: 0.3052 - learning_rate: 0.0010
+Epoch 5/30
+24/24 - 8s - 349ms/step - loss: 0.3236 - mae: 0.4609 - val_loss: 0.1379 - val_mae: 0.2881 - learning_rate: 0.0010
+Epoch 6/30
+24/24 - 9s - 364ms/step - loss: 0.3181 - mae: 0.4593 - val_loss: 0.1614 - val_mae: 0.3256 - learning_rate: 5.0000e-04
+Epoch 7/30
+24/24 - 8s - 347ms/step - loss: 0.3109 - mae: 0.4539 - val_loss: 0.1809 - val_mae: 0.3517 - learning_rate: 5.0000e-04
+Epoch 8/30
+24/24 - 9s - 367ms/step - loss: 0.3123 - mae: 0.4542 - val_loss: 0.1873 - val_mae: 0.3563 - learning_rate: 5.0000e-04
+Epoch 9/30
+24/24 - 9s - 355ms/step - loss: 0.3144 - mae: 0.4559 - val_loss: 0.2344 - val_mae: 0.4107 - learning_rate: 5.0000e-04
+Epoch 10/30
+24/24 - 9s - 357ms/step - loss: 0.3151 - mae: 0.4549 - val_loss: 0.2729 - val_mae: 0.4499 - learning_rate: 2.5000e-04
+Epoch 11/30
+24/24 - 8s - 341ms/step - loss: 0.3013 - mae: 0.4501 - val_loss: 0.3154 - val_mae: 0.4860 - learning_rate: 2.5000e-04
+Curvas salvas: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\TP3\EX1\Item_b\resultados\main\curvas_treino_validacao.png
+MAE teste = 0.2142 (unidade normalizada de steering)
+MAE equivalente = 5.35 graus (assumindo faixa +/-25.0 deg)
+Top 5 maiores erros salvos em top5_maiores_erros.png
+1. idx_teste=374 real=-1.0000 pred=0.0958 erro_abs=1.0958
+2. idx_teste=218 real=-1.0000 pred=0.0956 erro_abs=1.0956
+3. idx_teste=184 real=-1.0000 pred=0.0936 erro_abs=1.0936
+4. idx_teste=232 real=-1.0000 pred=0.0766 erro_abs=1.0766
+5. idx_teste=207 real=-1.0000 pred=0.0525 erro_abs=1.0525
+
+MAE por bin de steering (teste):
+  Bin 0: n= 11 | MAE=1.0130
+  Bin 1: n= 14 | MAE=0.6916
+  Bin 2: n= 29 | MAE=0.4246
+  Bin 3: n= 18 | MAE=0.2579
+  Bin 4: n=239 | MAE=0.0818
+  Bin 5: n= 16 | MAE=0.0879
+  Bin 6: n= 28 | MAE=0.2821
+  Bin 7: n= 11 | MAE=0.5138
+  Bin 8: n=  9 | MAE=0.8919
+Resumo: {'mae_teste_normalizado': 0.21417969465255737, 'mae_teste_graus_aprox': 5.354492366313934, 'top5_erros': [{'idx_teste': 374, 'real': -1.0, 'pred': 0.09579508006572723, 'erro_abs': 1.0957950353622437}, {'idx_teste': 218, 'real': -1.0, 'pred': 0.09563417732715607, 'erro_abs': 1.0956342220306396}, {'idx_teste': 184, 'real': -1.0, 'pred': 0.09364356100559235, 'erro_abs': 1.0936435461044312}, {'idx_teste': 232, 'real': -1.0, 'pred': 0.0766291469335556, 'erro_abs': 1.0766291618347168}, {'idx_teste': 207, 'real': -1.0, 'pred': 0.05250829458236694, 'erro_abs': 1.0525083541870117}]}
+TP3 EX1 Item B concluido em: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\TP3\EX1\Item_b\resultados\main
+TP3 EX1 Item B concluido em: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\TP3\EX1\Item_b\resultados\main

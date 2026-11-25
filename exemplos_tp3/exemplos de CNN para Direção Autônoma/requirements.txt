@@ -1,0 +1,7 @@
+# Recomendado: Python 3.11 ou 3.12
+numpy>=1.26
+matplotlib>=3.8
+Pillow>=10
+pandas>=2.1
+scikit-learn>=1.4
+tensorflow>=2.16,<3
