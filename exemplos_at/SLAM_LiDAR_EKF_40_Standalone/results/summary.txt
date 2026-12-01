@@ -1,0 +1,10 @@
+scans: 50
+rays_per_scan: 360
+noise_sigma_m: 0.05
+landmarks_estimated: 8
+mean_position_error_icp_m: 0.1329402570410774
+mean_position_error_ekf_m: 0.06306012395861113
+final_drift_icp_m: 0.2848799386370832
+final_error_ekf_m: 0.0829997116614294
+mean_error_reduction_percent: 52.565065419479296
+graph_slam_optimization_success: True

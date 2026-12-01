@@ -1,0 +1,3 @@
+step,time_s,previous,current,reason,episode
+3,0.6000000000000001,SEGUIR_FAIXA,ULTRAPASSAR,"ego=17.98 m/s < mínimo=18.00 m/s; faixa-alvo segura (frente=inf m, trás=inf m)",1
+29,5.800000000000001,ULTRAPASSAR,SEGUIR_FAIXA,faixa-alvo estabilizada e veículo líder ultrapassado,1

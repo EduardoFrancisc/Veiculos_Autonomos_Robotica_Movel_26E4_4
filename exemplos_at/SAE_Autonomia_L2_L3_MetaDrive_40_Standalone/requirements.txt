@@ -1,0 +1,3 @@
+# Ambiente completo — Python 3.11 recomendado
+-r requirements_highway.txt
+-r requirements_metadrive.txt

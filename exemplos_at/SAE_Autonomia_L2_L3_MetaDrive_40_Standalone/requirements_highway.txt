@@ -1,0 +1,6 @@
+# Python 3.11 recomendado
+numpy==1.26.4
+matplotlib>=3.8,<4
+gymnasium==1.4.0
+highway-env==1.10.2
+simple-pid>=2.0,<3

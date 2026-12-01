@@ -1,0 +1,1 @@
+Limitacoes do EKF-SLAM: custo quadratico no numero de landmarks, sensibilidade a associacao incorreta e linearizacao de Jacobianas. Graph-SLAM (pose graph) endereca isso com otimizacao global esparsa, fechamento de loop e menos dependencia de associacao sequencial.

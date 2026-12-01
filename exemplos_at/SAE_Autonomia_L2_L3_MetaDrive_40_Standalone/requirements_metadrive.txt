@@ -1,0 +1,13 @@
+# Python 3.11 recomendado para MetaDrive 0.4.3
+numpy==1.26.4
+matplotlib>=3.8,<4
+scipy>=1.11,<2
+gymnasium==1.4.0
+simple-pid>=2.0,<3
+metadrive-simulator==0.4.3
+opencv-python==4.10.0.84
+ultralytics>=8.3,<9
+pandas>=2.2,<3
+imageio>=2.34,<3
+imageio-ffmpeg>=0.5,<1
+Pillow>=10,<12

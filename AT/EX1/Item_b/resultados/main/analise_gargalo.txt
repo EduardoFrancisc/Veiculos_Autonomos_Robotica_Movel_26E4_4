@@ -1,0 +1,3 @@
+Analise de gargalo de latencia:
+Modulo mais lento (media): simulation (22.94 ms).
+O pipeline total e dominado pelo simulador/YOLO; otimizacoes incluem frame skip, resolucao reduzida e execucao em GPU.

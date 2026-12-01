@@ -1,0 +1,2 @@
+step,time_s,previous,current,reason
+0,0.0,SEGUIR_FAIXA,ULTRAPASSAR,"velocidade abaixo do mínimo; faixa-alvo segura (frente=inf m, trás=inf m)"

@@ -1,0 +1,7 @@
+{
+  "drift_final_m": 0.28487993863708067,
+  "mean_pose_error_m": 0.13294025704107637,
+  "n_scans": 50,
+  "icp_rmse": 0.09193638261887367,
+  "icp_fitness": 1.0
+}
