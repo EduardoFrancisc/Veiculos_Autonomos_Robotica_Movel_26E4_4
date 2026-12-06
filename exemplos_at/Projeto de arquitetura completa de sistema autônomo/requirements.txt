@@ -1,0 +1,17 @@
+# Recomendado: Python 3.11 em ambiente virtual dedicado
+metadrive-simulator==0.4.3
+gymnasium>=0.28,<1.0
+numpy>=1.24,<2.0
+opencv-python>=4.8
+ultralytics>=8.2,<9
+torch
+torchvision
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+mss>=9.0
+imageio>=2.31
+imageio-ffmpeg>=0.4.9
+Pillow>=10.0
+tqdm>=4.66
+simple-pid>=2.0,<3.0

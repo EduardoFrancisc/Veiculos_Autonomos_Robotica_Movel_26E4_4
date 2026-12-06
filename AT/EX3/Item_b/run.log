@@ -1,0 +1,1383 @@
+Dataset de origem do BC: demonstrations_expert.npz
+BC: {'episodes': 20, 'mean_reward': 27.760814668060146, 'std_reward': 0.7749153677405615, 'mean_speed_kmh': 72.09274950470291, 'collision_rate_pct': 0.0, 'mean_episode_steps': 40.0}
+PPO (melhor RL do Item A): {'episodes': 20, 'mean_reward': 27.760814668060146, 'std_reward': 0.7749153677405615, 'mean_speed_kmh': 72.09274950470291, 'collision_rate_pct': 0.0, 'mean_episode_steps': 40.0}
+
+Tabela comparativa:
+{'modelo': 'BC', 'recompensa_media': 27.7608, 'taxa_colisao_pct': 0.0, 'velocidade_media_kmh': 72.093, 'tempo_treinamento_s': 0.47, 'complexidade': 'Baixa a moderada (supervisao e dataset)'}
+{'modelo': 'PPO', 'recompensa_media': 27.7608, 'taxa_colisao_pct': 0.0, 'velocidade_media_kmh': 72.093, 'tempo_treinamento_s': 40431.31, 'complexidade': 'Alta (interacao e otimizacao de politica)'}
+Using cpu device
+Wrapping the env in a DummyVecEnv.
+Pesos do ator BC transferidos para o ator PPO; critico inicializado separadamente.
+Logging to C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\AT\EX3\Item_b\logs\tensorboard\BC_PPO_1
+[BC_PPO] 1000/50000 steps (2%) | 161s decorridos | ETA ~7911s (~131.9 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 33.9     |
+|    ep_rew_mean     | 25.1     |
+| time/              |          |
+|    fps             | 6        |
+|    iterations      | 1        |
+|    time_elapsed    | 165      |
+|    total_timesteps | 1024     |
+---------------------------------
+[BC_PPO] 2000/50000 steps (4%) | 325s decorridos | ETA ~7802s (~130.0 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 34.7         |
+|    ep_rew_mean          | 25.5         |
+| time/                   |              |
+|    fps                  | 6            |
+|    iterations           | 2            |
+|    time_elapsed         | 332          |
+|    total_timesteps      | 2048         |
+| train/                  |              |
+|    approx_kl            | 0.0050145113 |
+|    clip_fraction        | 0.0526       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.436       |
+|    explained_variance   | -0.00634     |
+|    learning_rate        | 0.0003       |
+|    loss                 | 6.85         |
+|    n_updates            | 10           |
+|    policy_gradient_loss | -0.00392     |
+|    value_loss           | 40           |
+------------------------------------------
+[BC_PPO] 3000/50000 steps (6%) | 486s decorridos | ETA ~7621s (~127.0 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 35.7         |
+|    ep_rew_mean          | 26.1         |
+| time/                   |              |
+|    fps                  | 6            |
+|    iterations           | 3            |
+|    time_elapsed         | 498          |
+|    total_timesteps      | 3072         |
+| train/                  |              |
+|    approx_kl            | 0.0037912768 |
+|    clip_fraction        | 0.0387       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.379       |
+|    explained_variance   | 0.00137      |
+|    learning_rate        | 0.0003       |
+|    loss                 | 6.69         |
+|    n_updates            | 20           |
+|    policy_gradient_loss | -0.00334     |
+|    value_loss           | 19.4         |
+------------------------------------------
+[BC_PPO] 4000/50000 steps (8%) | 648s decorridos | ETA ~7457s (~124.3 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 36.8         |
+|    ep_rew_mean          | 26.7         |
+| time/                   |              |
+|    fps                  | 6            |
+|    iterations           | 4            |
+|    time_elapsed         | 664          |
+|    total_timesteps      | 4096         |
+| train/                  |              |
+|    approx_kl            | 0.0023129852 |
+|    clip_fraction        | 0.0385       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.381       |
+|    explained_variance   | 0.0124       |
+|    learning_rate        | 0.0003       |
+|    loss                 | 5.71         |
+|    n_updates            | 30           |
+|    policy_gradient_loss | -0.00543     |
+|    value_loss           | 17.3         |
+------------------------------------------
+Eval num_timesteps=5000, episode_reward=27.94 +/- 1.21
+Episode length: 40.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 40         |
+|    mean_reward          | 27.9       |
+| time/                   |            |
+|    total_timesteps      | 5000       |
+| train/                  |            |
+|    approx_kl            | 0.00145396 |
+|    clip_fraction        | 0.00264    |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.327     |
+|    explained_variance   | 0.12       |
+|    learning_rate        | 0.0003     |
+|    loss                 | 5.83       |
+|    n_updates            | 40         |
+|    policy_gradient_loss | -0.00107   |
+|    value_loss           | 17.6       |
+----------------------------------------
+New best mean reward!
+[BC_PPO] 5000/50000 steps (10%) | 842s decorridos | ETA ~7575s (~126.3 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 37.3     |
+|    ep_rew_mean     | 26.9     |
+| time/              |          |
+|    fps             | 5        |
+|    iterations      | 5        |
+|    time_elapsed    | 861      |
+|    total_timesteps | 5120     |
+---------------------------------
+[BC_PPO] 6000/50000 steps (12%) | 1007s decorridos | ETA ~7381s (~123.0 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 38           |
+|    ep_rew_mean          | 27.2         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 6            |
+|    time_elapsed         | 1029         |
+|    total_timesteps      | 6144         |
+| train/                  |              |
+|    approx_kl            | 0.0019019488 |
+|    clip_fraction        | 0.0339       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.281       |
+|    explained_variance   | 0.0678       |
+|    learning_rate        | 0.0003       |
+|    loss                 | 6.01         |
+|    n_updates            | 50           |
+|    policy_gradient_loss | -0.00227     |
+|    value_loss           | 18.7         |
+------------------------------------------
+[BC_PPO] 7000/50000 steps (14%) | 1168s decorridos | ETA ~7178s (~119.6 min)
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 38.3        |
+|    ep_rew_mean          | 27.4        |
+| time/                   |             |
+|    fps                  | 5           |
+|    iterations           | 7           |
+|    time_elapsed         | 1196        |
+|    total_timesteps      | 7168        |
+| train/                  |             |
+|    approx_kl            | 0.001474319 |
+|    clip_fraction        | 0.0274      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.222      |
+|    explained_variance   | 0.247       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 1.62        |
+|    n_updates            | 60          |
+|    policy_gradient_loss | -0.00146    |
+|    value_loss           | 10.2        |
+-----------------------------------------
+[BC_PPO] 8000/50000 steps (16%) | 1333s decorridos | ETA ~7000s (~116.7 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 38.2         |
+|    ep_rew_mean          | 27.2         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 8            |
+|    time_elapsed         | 1370         |
+|    total_timesteps      | 8192         |
+| train/                  |              |
+|    approx_kl            | 0.0018990419 |
+|    clip_fraction        | 0.0421       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.187       |
+|    explained_variance   | 0.309        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 5.06         |
+|    n_updates            | 70           |
+|    policy_gradient_loss | -0.00327     |
+|    value_loss           | 12.2         |
+------------------------------------------
+[BC_PPO] 9000/50000 steps (18%) | 1543s decorridos | ETA ~7031s (~117.2 min)
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 39.2        |
+|    ep_rew_mean          | 27.8        |
+| time/                   |             |
+|    fps                  | 5           |
+|    iterations           | 9           |
+|    time_elapsed         | 1579        |
+|    total_timesteps      | 9216        |
+| train/                  |             |
+|    approx_kl            | 0.001344373 |
+|    clip_fraction        | 0.0308      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.155      |
+|    explained_variance   | 0.298       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 3.56        |
+|    n_updates            | 80          |
+|    policy_gradient_loss | -0.00586    |
+|    value_loss           | 11.6        |
+-----------------------------------------
+Eval num_timesteps=10000, episode_reward=23.49 +/- 9.11
+Episode length: 33.80 +/- 12.40
+-------------------------------------------
+| eval/                   |               |
+|    mean_ep_length       | 33.8          |
+|    mean_reward          | 23.5          |
+| time/                   |               |
+|    total_timesteps      | 10000         |
+| train/                  |               |
+|    approx_kl            | 0.00070510263 |
+|    clip_fraction        | 0.00488       |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -0.161        |
+|    explained_variance   | 0.741         |
+|    learning_rate        | 0.0003        |
+|    loss                 | 0.924         |
+|    n_updates            | 90            |
+|    policy_gradient_loss | 4.93e-06      |
+|    value_loss           | 2.69          |
+-------------------------------------------
+[BC_PPO] 10000/50000 steps (20%) | 1735s decorridos | ETA ~6938s (~115.6 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 39.5     |
+|    ep_rew_mean     | 28       |
+| time/              |          |
+|    fps             | 5        |
+|    iterations      | 10       |
+|    time_elapsed    | 1773     |
+|    total_timesteps | 10240    |
+---------------------------------
+[BC_PPO] 11000/50000 steps (22%) | 1898s decorridos | ETA ~6730s (~112.2 min)
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 39.4          |
+|    ep_rew_mean          | 27.9          |
+| time/                   |               |
+|    fps                  | 5             |
+|    iterations           | 11            |
+|    time_elapsed         | 1942          |
+|    total_timesteps      | 11264         |
+| train/                  |               |
+|    approx_kl            | 0.00010384963 |
+|    clip_fraction        | 0.00479       |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -0.178        |
+|    explained_variance   | 0.806         |
+|    learning_rate        | 0.0003        |
+|    loss                 | 0.74          |
+|    n_updates            | 100           |
+|    policy_gradient_loss | -0.000289     |
+|    value_loss           | 1.81          |
+-------------------------------------------
+[BC_PPO] 12000/50000 steps (24%) | 2062s decorridos | ETA ~6529s (~108.8 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.3         |
+|    ep_rew_mean          | 27.8         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 12           |
+|    time_elapsed         | 2107         |
+|    total_timesteps      | 12288        |
+| train/                  |              |
+|    approx_kl            | 0.0003668717 |
+|    clip_fraction        | 0.00566      |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.182       |
+|    explained_variance   | 0.383        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 17.6         |
+|    n_updates            | 110          |
+|    policy_gradient_loss | 1.1e-05      |
+|    value_loss           | 8.69         |
+------------------------------------------
+[BC_PPO] 13000/50000 steps (26%) | 2227s decorridos | ETA ~6338s (~105.6 min)
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 39         |
+|    ep_rew_mean          | 27.6       |
+| time/                   |            |
+|    fps                  | 5          |
+|    iterations           | 13         |
+|    time_elapsed         | 2278       |
+|    total_timesteps      | 13312      |
+| train/                  |            |
+|    approx_kl            | 0.00067542 |
+|    clip_fraction        | 0.00635    |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.19      |
+|    explained_variance   | 0.206      |
+|    learning_rate        | 0.0003     |
+|    loss                 | 3.22       |
+|    n_updates            | 120        |
+|    policy_gradient_loss | 2.06e-05   |
+|    value_loss           | 36         |
+----------------------------------------
+[BC_PPO] 14000/50000 steps (28%) | 2392s decorridos | ETA ~6151s (~102.5 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39           |
+|    ep_rew_mean          | 27.5         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 14           |
+|    time_elapsed         | 2447         |
+|    total_timesteps      | 14336        |
+| train/                  |              |
+|    approx_kl            | 0.0009825802 |
+|    clip_fraction        | 0.0255       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.14        |
+|    explained_variance   | 0.252        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 7.92         |
+|    n_updates            | 130          |
+|    policy_gradient_loss | -0.00188     |
+|    value_loss           | 39.3         |
+------------------------------------------
+Eval num_timesteps=15000, episode_reward=27.76 +/- 1.04
+Episode length: 40.00 +/- 0.00
+------------------------------------------
+| eval/                   |              |
+|    mean_ep_length       | 40           |
+|    mean_reward          | 27.8         |
+| time/                   |              |
+|    total_timesteps      | 15000        |
+| train/                  |              |
+|    approx_kl            | 0.0011817587 |
+|    clip_fraction        | 0.0157       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.154       |
+|    explained_variance   | 0.858        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.478        |
+|    n_updates            | 140          |
+|    policy_gradient_loss | -0.00135     |
+|    value_loss           | 1.38         |
+------------------------------------------
+[BC_PPO] 15000/50000 steps (30%) | 2589s decorridos | ETA ~6040s (~100.7 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 39.3     |
+|    ep_rew_mean     | 27.8     |
+| time/              |          |
+|    fps             | 5        |
+|    iterations      | 15       |
+|    time_elapsed    | 2647     |
+|    total_timesteps | 15360    |
+---------------------------------
+[BC_PPO] 16000/50000 steps (32%) | 2752s decorridos | ETA ~5847s (~97.5 min)
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 39.6          |
+|    ep_rew_mean          | 28.1          |
+| time/                   |               |
+|    fps                  | 5             |
+|    iterations           | 16            |
+|    time_elapsed         | 2813          |
+|    total_timesteps      | 16384         |
+| train/                  |               |
+|    approx_kl            | 0.00096448313 |
+|    clip_fraction        | 0.0156        |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -0.178        |
+|    explained_variance   | 0.936         |
+|    learning_rate        | 0.0003        |
+|    loss                 | 0.257         |
+|    n_updates            | 150           |
+|    policy_gradient_loss | -0.000175     |
+|    value_loss           | 0.766         |
+-------------------------------------------
+[BC_PPO] 17000/50000 steps (34%) | 2913s decorridos | ETA ~5654s (~94.2 min)
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 40          |
+|    ep_rew_mean          | 28.5        |
+| time/                   |             |
+|    fps                  | 5           |
+|    iterations           | 17          |
+|    time_elapsed         | 2977        |
+|    total_timesteps      | 17408       |
+| train/                  |             |
+|    approx_kl            | 0.010713103 |
+|    clip_fraction        | 0.0386      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.236      |
+|    explained_variance   | 0.922       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.162       |
+|    n_updates            | 160         |
+|    policy_gradient_loss | -0.00636    |
+|    value_loss           | 0.679       |
+-----------------------------------------
+[BC_PPO] 18000/50000 steps (36%) | 3073s decorridos | ETA ~5464s (~91.1 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 38.1         |
+|    ep_rew_mean          | 27.3         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 18           |
+|    time_elapsed         | 3142         |
+|    total_timesteps      | 18432        |
+| train/                  |              |
+|    approx_kl            | 0.0047477605 |
+|    clip_fraction        | 0.0518       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.348       |
+|    explained_variance   | 0.948        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.248        |
+|    n_updates            | 170          |
+|    policy_gradient_loss | -0.00758     |
+|    value_loss           | 0.512        |
+------------------------------------------
+[BC_PPO] 19000/50000 steps (38%) | 3234s decorridos | ETA ~5276s (~87.9 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 37.9         |
+|    ep_rew_mean          | 27.2         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 19           |
+|    time_elapsed         | 3307         |
+|    total_timesteps      | 19456        |
+| train/                  |              |
+|    approx_kl            | 0.0032898295 |
+|    clip_fraction        | 0.0182       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.336       |
+|    explained_variance   | -0.0311      |
+|    learning_rate        | 0.0003       |
+|    loss                 | 41.7         |
+|    n_updates            | 180          |
+|    policy_gradient_loss | -0.00209     |
+|    value_loss           | 180          |
+------------------------------------------
+Eval num_timesteps=20000, episode_reward=27.23 +/- 1.07
+Episode length: 40.00 +/- 0.00
+------------------------------------------
+| eval/                   |              |
+|    mean_ep_length       | 40           |
+|    mean_reward          | 27.2         |
+| time/                   |              |
+|    total_timesteps      | 20000        |
+| train/                  |              |
+|    approx_kl            | 0.0047328174 |
+|    clip_fraction        | 0.0338       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.342       |
+|    explained_variance   | 0.19         |
+|    learning_rate        | 0.0003       |
+|    loss                 | 12           |
+|    n_updates            | 190          |
+|    policy_gradient_loss | -0.000673    |
+|    value_loss           | 19.5         |
+------------------------------------------
+[BC_PPO] 20000/50000 steps (40%) | 3428s decorridos | ETA ~5141s (~85.7 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 37       |
+|    ep_rew_mean     | 26.6     |
+| time/              |          |
+|    fps             | 5        |
+|    iterations      | 20       |
+|    time_elapsed    | 3504     |
+|    total_timesteps | 20480    |
+---------------------------------
+[BC_PPO] 21000/50000 steps (42%) | 3588s decorridos | ETA ~4955s (~82.6 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 37.1         |
+|    ep_rew_mean          | 26.6         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 21           |
+|    time_elapsed         | 3668         |
+|    total_timesteps      | 21504        |
+| train/                  |              |
+|    approx_kl            | 0.0031650888 |
+|    clip_fraction        | 0.0759       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.305       |
+|    explained_variance   | -0.0138      |
+|    learning_rate        | 0.0003       |
+|    loss                 | 120          |
+|    n_updates            | 200          |
+|    policy_gradient_loss | -0.00878     |
+|    value_loss           | 125          |
+------------------------------------------
+[BC_PPO] 22000/50000 steps (44%) | 3749s decorridos | ETA ~4772s (~79.5 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 38.4         |
+|    ep_rew_mean          | 27.6         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 22           |
+|    time_elapsed         | 3833         |
+|    total_timesteps      | 22528        |
+| train/                  |              |
+|    approx_kl            | 0.0019785434 |
+|    clip_fraction        | 0.0276       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.325       |
+|    explained_variance   | 0.636        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.39         |
+|    n_updates            | 210          |
+|    policy_gradient_loss | -0.00296     |
+|    value_loss           | 1.12         |
+------------------------------------------
+[BC_PPO] 23000/50000 steps (46%) | 3910s decorridos | ETA ~4589s (~76.5 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 38.6         |
+|    ep_rew_mean          | 27.8         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 23           |
+|    time_elapsed         | 3998         |
+|    total_timesteps      | 23552        |
+| train/                  |              |
+|    approx_kl            | 0.0020783092 |
+|    clip_fraction        | 0.0288       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.359       |
+|    explained_variance   | 0.00818      |
+|    learning_rate        | 0.0003       |
+|    loss                 | 3.04         |
+|    n_updates            | 220          |
+|    policy_gradient_loss | -0.00113     |
+|    value_loss           | 41.1         |
+------------------------------------------
+[BC_PPO] 24000/50000 steps (48%) | 4070s decorridos | ETA ~4410s (~73.5 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 38.7         |
+|    ep_rew_mean          | 27.7         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 24           |
+|    time_elapsed         | 4163         |
+|    total_timesteps      | 24576        |
+| train/                  |              |
+|    approx_kl            | 0.0021492217 |
+|    clip_fraction        | 0.00947      |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.321       |
+|    explained_variance   | -0.0341      |
+|    learning_rate        | 0.0003       |
+|    loss                 | 15           |
+|    n_updates            | 230          |
+|    policy_gradient_loss | -0.00245     |
+|    value_loss           | 72.8         |
+------------------------------------------
+Eval num_timesteps=25000, episode_reward=29.01 +/- 0.44
+Episode length: 40.00 +/- 0.00
+------------------------------------------
+| eval/                   |              |
+|    mean_ep_length       | 40           |
+|    mean_reward          | 29           |
+| time/                   |              |
+|    total_timesteps      | 25000        |
+| train/                  |              |
+|    approx_kl            | 0.0021097655 |
+|    clip_fraction        | 0.0444       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.257       |
+|    explained_variance   | 0.05         |
+|    learning_rate        | 0.0003       |
+|    loss                 | 49.4         |
+|    n_updates            | 240          |
+|    policy_gradient_loss | -0.00512     |
+|    value_loss           | 46           |
+------------------------------------------
+New best mean reward!
+[BC_PPO] 25000/50000 steps (50%) | 4264s decorridos | ETA ~4264s (~71.1 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 38.9     |
+|    ep_rew_mean     | 27.7     |
+| time/              |          |
+|    fps             | 5        |
+|    iterations      | 25       |
+|    time_elapsed    | 4362     |
+|    total_timesteps | 25600    |
+---------------------------------
+[BC_PPO] 26000/50000 steps (52%) | 4428s decorridos | ETA ~4087s (~68.1 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.4         |
+|    ep_rew_mean          | 28           |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 26           |
+|    time_elapsed         | 4529         |
+|    total_timesteps      | 26624        |
+| train/                  |              |
+|    approx_kl            | 0.0025004814 |
+|    clip_fraction        | 0.026        |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.249       |
+|    explained_variance   | 0.38         |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.434        |
+|    n_updates            | 250          |
+|    policy_gradient_loss | -0.000122    |
+|    value_loss           | 1.13         |
+------------------------------------------
+[BC_PPO] 27000/50000 steps (54%) | 4593s decorridos | ETA ~3912s (~65.2 min)
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 39.7        |
+|    ep_rew_mean          | 28          |
+| time/                   |             |
+|    fps                  | 5           |
+|    iterations           | 27          |
+|    time_elapsed         | 4698        |
+|    total_timesteps      | 27648       |
+| train/                  |             |
+|    approx_kl            | 0.008080693 |
+|    clip_fraction        | 0.0458      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.233      |
+|    explained_variance   | 0.217       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.235       |
+|    n_updates            | 260         |
+|    policy_gradient_loss | -0.00508    |
+|    value_loss           | 0.752       |
+-----------------------------------------
+[BC_PPO] 28000/50000 steps (56%) | 4756s decorridos | ETA ~3737s (~62.3 min)
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 39.7        |
+|    ep_rew_mean          | 28.1        |
+| time/                   |             |
+|    fps                  | 5           |
+|    iterations           | 28          |
+|    time_elapsed         | 4866        |
+|    total_timesteps      | 28672       |
+| train/                  |             |
+|    approx_kl            | 0.005614415 |
+|    clip_fraction        | 0.0363      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.262      |
+|    explained_variance   | -0.101      |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.154       |
+|    n_updates            | 270         |
+|    policy_gradient_loss | -0.00326    |
+|    value_loss           | 0.4         |
+-----------------------------------------
+[BC_PPO] 29000/50000 steps (58%) | 4919s decorridos | ETA ~3562s (~59.4 min)
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 39.6        |
+|    ep_rew_mean          | 28.2        |
+| time/                   |             |
+|    fps                  | 5           |
+|    iterations           | 29          |
+|    time_elapsed         | 5031        |
+|    total_timesteps      | 29696       |
+| train/                  |             |
+|    approx_kl            | 0.001463127 |
+|    clip_fraction        | 0.0335      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.26       |
+|    explained_variance   | -0.00955    |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.141       |
+|    n_updates            | 280         |
+|    policy_gradient_loss | -5.16e-05   |
+|    value_loss           | 18.5        |
+-----------------------------------------
+Eval num_timesteps=30000, episode_reward=28.12 +/- 0.44
+Episode length: 40.00 +/- 0.00
+------------------------------------------
+| eval/                   |              |
+|    mean_ep_length       | 40           |
+|    mean_reward          | 28.1         |
+| time/                   |              |
+|    total_timesteps      | 30000        |
+| train/                  |              |
+|    approx_kl            | 0.0023168547 |
+|    clip_fraction        | 0.0259       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.27        |
+|    explained_variance   | 0.0242       |
+|    learning_rate        | 0.0003       |
+|    loss                 | 16.8         |
+|    n_updates            | 290          |
+|    policy_gradient_loss | -0.00431     |
+|    value_loss           | 29.7         |
+------------------------------------------
+[BC_PPO] 30000/50000 steps (60%) | 5115s decorridos | ETA ~3410s (~56.8 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 39.6     |
+|    ep_rew_mean     | 28.2     |
+| time/              |          |
+|    fps             | 5        |
+|    iterations      | 30       |
+|    time_elapsed    | 5231     |
+|    total_timesteps | 30720    |
+---------------------------------
+[BC_PPO] 31000/50000 steps (62%) | 5277s decorridos | ETA ~3234s (~53.9 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.6         |
+|    ep_rew_mean          | 28.3         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 31           |
+|    time_elapsed         | 5397         |
+|    total_timesteps      | 31744        |
+| train/                  |              |
+|    approx_kl            | 0.0008651064 |
+|    clip_fraction        | 0.0112       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.248       |
+|    explained_variance   | 0.799        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.0942       |
+|    n_updates            | 300          |
+|    policy_gradient_loss | 6.1e-05      |
+|    value_loss           | 0.259        |
+------------------------------------------
+[BC_PPO] 32000/50000 steps (64%) | 5439s decorridos | ETA ~3060s (~51.0 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.6         |
+|    ep_rew_mean          | 28.3         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 32           |
+|    time_elapsed         | 5565         |
+|    total_timesteps      | 32768        |
+| train/                  |              |
+|    approx_kl            | 0.0011271173 |
+|    clip_fraction        | 0.0139       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.2         |
+|    explained_variance   | 0.106        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 1.1          |
+|    n_updates            | 310          |
+|    policy_gradient_loss | 5.29e-05     |
+|    value_loss           | 29.7         |
+------------------------------------------
+[BC_PPO] 33000/50000 steps (66%) | 5603s decorridos | ETA ~2887s (~48.1 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.4         |
+|    ep_rew_mean          | 28.2         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 33           |
+|    time_elapsed         | 5731         |
+|    total_timesteps      | 33792        |
+| train/                  |              |
+|    approx_kl            | 0.0012087425 |
+|    clip_fraction        | 0.0122       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.187       |
+|    explained_variance   | 0.251        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 52.1         |
+|    n_updates            | 320          |
+|    policy_gradient_loss | 0.000482     |
+|    value_loss           | 16.8         |
+------------------------------------------
+[BC_PPO] 34000/50000 steps (68%) | 5765s decorridos | ETA ~2713s (~45.2 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.4         |
+|    ep_rew_mean          | 28.1         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 34           |
+|    time_elapsed         | 5897         |
+|    total_timesteps      | 34816        |
+| train/                  |              |
+|    approx_kl            | 0.0009909722 |
+|    clip_fraction        | 0.0118       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.184       |
+|    explained_variance   | 0.199        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 25           |
+|    n_updates            | 330          |
+|    policy_gradient_loss | -0.000664    |
+|    value_loss           | 30.4         |
+------------------------------------------
+Eval num_timesteps=35000, episode_reward=27.94 +/- 0.91
+Episode length: 40.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 40          |
+|    mean_reward          | 27.9        |
+| time/                   |             |
+|    total_timesteps      | 35000       |
+| train/                  |             |
+|    approx_kl            | 0.003190765 |
+|    clip_fraction        | 0.0248      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.24       |
+|    explained_variance   | 0.97        |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.106       |
+|    n_updates            | 340         |
+|    policy_gradient_loss | -0.000958   |
+|    value_loss           | 0.237       |
+-----------------------------------------
+[BC_PPO] 35000/50000 steps (70%) | 5960s decorridos | ETA ~2554s (~42.6 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 38.9     |
+|    ep_rew_mean     | 27.6     |
+| time/              |          |
+|    fps             | 5        |
+|    iterations      | 35       |
+|    time_elapsed    | 6095     |
+|    total_timesteps | 35840    |
+---------------------------------
+[BC_PPO] 36000/50000 steps (72%) | 6122s decorridos | ETA ~2381s (~39.7 min)
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 38.4          |
+|    ep_rew_mean          | 27.2          |
+| time/                   |               |
+|    fps                  | 5             |
+|    iterations           | 36            |
+|    time_elapsed         | 6262          |
+|    total_timesteps      | 36864         |
+| train/                  |               |
+|    approx_kl            | 0.00039355812 |
+|    clip_fraction        | 0.0111        |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -0.192        |
+|    explained_variance   | 0.133         |
+|    learning_rate        | 0.0003        |
+|    loss                 | 10.3          |
+|    n_updates            | 350           |
+|    policy_gradient_loss | -0.000643     |
+|    value_loss           | 59.5          |
+-------------------------------------------
+[BC_PPO] 37000/50000 steps (74%) | 6285s decorridos | ETA ~2208s (~36.8 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 38.2         |
+|    ep_rew_mean          | 27.1         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 37           |
+|    time_elapsed         | 6427         |
+|    total_timesteps      | 37888        |
+| train/                  |              |
+|    approx_kl            | 0.0013817362 |
+|    clip_fraction        | 0.0203       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.177       |
+|    explained_variance   | 0.205        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 74.6         |
+|    n_updates            | 360          |
+|    policy_gradient_loss | -0.00349     |
+|    value_loss           | 82.1         |
+------------------------------------------
+[BC_PPO] 38000/50000 steps (76%) | 6447s decorridos | ETA ~2036s (~33.9 min)
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 38.6          |
+|    ep_rew_mean          | 27.4          |
+| time/                   |               |
+|    fps                  | 5             |
+|    iterations           | 38            |
+|    time_elapsed         | 6595          |
+|    total_timesteps      | 38912         |
+| train/                  |               |
+|    approx_kl            | 0.00084189745 |
+|    clip_fraction        | 0.00459       |
+|    clip_range           | 0.2           |
+|    entropy_loss         | -0.167        |
+|    explained_variance   | 0.334         |
+|    learning_rate        | 0.0003        |
+|    loss                 | 0.435         |
+|    n_updates            | 370           |
+|    policy_gradient_loss | -0.000617     |
+|    value_loss           | 24.1          |
+-------------------------------------------
+[BC_PPO] 39000/50000 steps (78%) | 6610s decorridos | ETA ~1864s (~31.1 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.1         |
+|    ep_rew_mean          | 27.8         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 39           |
+|    time_elapsed         | 6761         |
+|    total_timesteps      | 39936        |
+| train/                  |              |
+|    approx_kl            | 7.004518e-05 |
+|    clip_fraction        | 0.00674      |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.142       |
+|    explained_variance   | 0.969        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.0928       |
+|    n_updates            | 380          |
+|    policy_gradient_loss | -0.000389    |
+|    value_loss           | 0.338        |
+------------------------------------------
+Eval num_timesteps=40000, episode_reward=28.29 +/- 0.67
+Episode length: 40.00 +/- 0.00
+------------------------------------------
+| eval/                   |              |
+|    mean_ep_length       | 40           |
+|    mean_reward          | 28.3         |
+| time/                   |              |
+|    total_timesteps      | 40000        |
+| train/                  |              |
+|    approx_kl            | 0.0011527122 |
+|    clip_fraction        | 0.0116       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.131       |
+|    explained_variance   | 0.975        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.06         |
+|    n_updates            | 390          |
+|    policy_gradient_loss | 0.000133     |
+|    value_loss           | 0.23         |
+------------------------------------------
+[BC_PPO] 40000/50000 steps (80%) | 6805s decorridos | ETA ~1701s (~28.4 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 39.7     |
+|    ep_rew_mean     | 28.2     |
+| time/              |          |
+|    fps             | 5        |
+|    iterations      | 40       |
+|    time_elapsed    | 6959     |
+|    total_timesteps | 40960    |
+---------------------------------
+[BC_PPO] 41000/50000 steps (82%) | 6967s decorridos | ETA ~1529s (~25.5 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 40           |
+|    ep_rew_mean          | 28.4         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 41           |
+|    time_elapsed         | 7125         |
+|    total_timesteps      | 41984        |
+| train/                  |              |
+|    approx_kl            | 0.0018652687 |
+|    clip_fraction        | 0.0184       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.174       |
+|    explained_variance   | 0.982        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.0954       |
+|    n_updates            | 400          |
+|    policy_gradient_loss | -0.000876    |
+|    value_loss           | 0.159        |
+------------------------------------------
+[BC_PPO] 42000/50000 steps (84%) | 7129s decorridos | ETA ~1358s (~22.6 min)
+[BC_PPO] 43000/50000 steps (86%) | 7292s decorridos | ETA ~1187s (~19.8 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.7         |
+|    ep_rew_mean          | 28.2         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 42           |
+|    time_elapsed         | 7293         |
+|    total_timesteps      | 43008        |
+| train/                  |              |
+|    approx_kl            | 0.0016436145 |
+|    clip_fraction        | 0.0228       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.218       |
+|    explained_variance   | 0.988        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.0379       |
+|    n_updates            | 410          |
+|    policy_gradient_loss | -0.00187     |
+|    value_loss           | 0.121        |
+------------------------------------------
+[BC_PPO] 44000/50000 steps (88%) | 7455s decorridos | ETA ~1017s (~16.9 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.7         |
+|    ep_rew_mean          | 28.2         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 43           |
+|    time_elapsed         | 7460         |
+|    total_timesteps      | 44032        |
+| train/                  |              |
+|    approx_kl            | 0.0002509944 |
+|    clip_fraction        | 0.00928      |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.221       |
+|    explained_variance   | 0.334        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.435        |
+|    n_updates            | 420          |
+|    policy_gradient_loss | 0.000443     |
+|    value_loss           | 26.3         |
+------------------------------------------
+Eval num_timesteps=45000, episode_reward=28.12 +/- 0.91
+Episode length: 40.00 +/- 0.00
+------------------------------------------
+| eval/                   |              |
+|    mean_ep_length       | 40           |
+|    mean_reward          | 28.1         |
+| time/                   |              |
+|    total_timesteps      | 45000        |
+| train/                  |              |
+|    approx_kl            | 0.0015323798 |
+|    clip_fraction        | 0.0207       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.214       |
+|    explained_variance   | 0.986        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.0358       |
+|    n_updates            | 430          |
+|    policy_gradient_loss | -0.00149     |
+|    value_loss           | 0.126        |
+------------------------------------------
+[BC_PPO] 45000/50000 steps (90%) | 7651s decorridos | ETA ~850s (~14.2 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 39.4     |
+|    ep_rew_mean     | 27.8     |
+| time/              |          |
+|    fps             | 5        |
+|    iterations      | 44       |
+|    time_elapsed    | 7659     |
+|    total_timesteps | 45056    |
+---------------------------------
+[BC_PPO] 46000/50000 steps (92%) | 7812s decorridos | ETA ~679s (~11.3 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.4         |
+|    ep_rew_mean          | 28           |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 45           |
+|    time_elapsed         | 7825         |
+|    total_timesteps      | 46080        |
+| train/                  |              |
+|    approx_kl            | 0.0019056313 |
+|    clip_fraction        | 0.0322       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.271       |
+|    explained_variance   | 0.203        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 18.5         |
+|    n_updates            | 440          |
+|    policy_gradient_loss | -0.000859    |
+|    value_loss           | 26.6         |
+------------------------------------------
+[BC_PPO] 47000/50000 steps (94%) | 7978s decorridos | ETA ~509s (~8.5 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 39.7         |
+|    ep_rew_mean          | 28.2         |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 46           |
+|    time_elapsed         | 7995         |
+|    total_timesteps      | 47104        |
+| train/                  |              |
+|    approx_kl            | 0.0038288045 |
+|    clip_fraction        | 0.0674       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.348       |
+|    explained_variance   | 0.971        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.0737       |
+|    n_updates            | 450          |
+|    policy_gradient_loss | -0.00696     |
+|    value_loss           | 0.162        |
+------------------------------------------
+[BC_PPO] 48000/50000 steps (96%) | 8143s decorridos | ETA ~339s (~5.7 min)
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 39.4        |
+|    ep_rew_mean          | 28.2        |
+| time/                   |             |
+|    fps                  | 5           |
+|    iterations           | 47          |
+|    time_elapsed         | 8163        |
+|    total_timesteps      | 48128       |
+| train/                  |             |
+|    approx_kl            | 0.015364429 |
+|    clip_fraction        | 0.0634      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.423      |
+|    explained_variance   | 0.975       |
+|    learning_rate        | 0.0003      |
+|    loss                 | 0.024       |
+|    n_updates            | 460         |
+|    policy_gradient_loss | -0.00999    |
+|    value_loss           | 0.164       |
+-----------------------------------------
+[BC_PPO] 49000/50000 steps (98%) | 8305s decorridos | ETA ~169s (~2.8 min)
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 38.8         |
+|    ep_rew_mean          | 28           |
+| time/                   |              |
+|    fps                  | 5            |
+|    iterations           | 48           |
+|    time_elapsed         | 8329         |
+|    total_timesteps      | 49152        |
+| train/                  |              |
+|    approx_kl            | 0.0024075473 |
+|    clip_fraction        | 0.000879     |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.442       |
+|    explained_variance   | 0.0215       |
+|    learning_rate        | 0.0003       |
+|    loss                 | 84.7         |
+|    n_updates            | 470          |
+|    policy_gradient_loss | -0.00127     |
+|    value_loss           | 134          |
+------------------------------------------
+Eval num_timesteps=50000, episode_reward=28.29 +/- 0.67
+Episode length: 40.00 +/- 0.00
+------------------------------------------
+| eval/                   |              |
+|    mean_ep_length       | 40           |
+|    mean_reward          | 28.3         |
+| time/                   |              |
+|    total_timesteps      | 50000        |
+| train/                  |              |
+|    approx_kl            | 0.0022669686 |
+|    clip_fraction        | 0.00537      |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -0.418       |
+|    explained_variance   | 0.118        |
+|    learning_rate        | 0.0003       |
+|    loss                 | 0.797        |
+|    n_updates            | 480          |
+|    policy_gradient_loss | -0.000798    |
+|    value_loss           | 43.3         |
+------------------------------------------
+[BC_PPO] 50000/50000 steps (100%) | 8498s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50001/50000 steps (100%) | 8498s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50002/50000 steps (100%) | 8499s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50003/50000 steps (100%) | 8499s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50004/50000 steps (100%) | 8499s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50005/50000 steps (100%) | 8499s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50006/50000 steps (100%) | 8499s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50007/50000 steps (100%) | 8499s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50008/50000 steps (100%) | 8500s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50009/50000 steps (100%) | 8500s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50010/50000 steps (100%) | 8500s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50011/50000 steps (100%) | 8500s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50012/50000 steps (100%) | 8500s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50013/50000 steps (100%) | 8500s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50014/50000 steps (100%) | 8501s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50015/50000 steps (100%) | 8501s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50016/50000 steps (100%) | 8501s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50017/50000 steps (100%) | 8501s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50018/50000 steps (100%) | 8501s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50019/50000 steps (100%) | 8501s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50020/50000 steps (100%) | 8502s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50021/50000 steps (100%) | 8502s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50022/50000 steps (100%) | 8502s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50023/50000 steps (100%) | 8502s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50024/50000 steps (100%) | 8502s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50025/50000 steps (100%) | 8502s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50026/50000 steps (100%) | 8502s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50027/50000 steps (100%) | 8503s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50028/50000 steps (100%) | 8503s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50029/50000 steps (100%) | 8503s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50030/50000 steps (100%) | 8503s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50031/50000 steps (100%) | 8503s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50032/50000 steps (100%) | 8503s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50033/50000 steps (100%) | 8504s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50034/50000 steps (100%) | 8504s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50035/50000 steps (100%) | 8504s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50036/50000 steps (100%) | 8504s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50037/50000 steps (100%) | 8504s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50038/50000 steps (100%) | 8504s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50039/50000 steps (100%) | 8505s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50040/50000 steps (100%) | 8505s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50041/50000 steps (100%) | 8505s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50042/50000 steps (100%) | 8505s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50043/50000 steps (100%) | 8505s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50044/50000 steps (100%) | 8506s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50045/50000 steps (100%) | 8506s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50046/50000 steps (100%) | 8506s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50047/50000 steps (100%) | 8506s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50048/50000 steps (100%) | 8506s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50049/50000 steps (100%) | 8506s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50050/50000 steps (100%) | 8506s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50051/50000 steps (100%) | 8507s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50052/50000 steps (100%) | 8507s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50053/50000 steps (100%) | 8507s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50054/50000 steps (100%) | 8507s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50055/50000 steps (100%) | 8507s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50056/50000 steps (100%) | 8507s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50057/50000 steps (100%) | 8508s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50058/50000 steps (100%) | 8508s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50059/50000 steps (100%) | 8508s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50060/50000 steps (100%) | 8508s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50061/50000 steps (100%) | 8508s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50062/50000 steps (100%) | 8508s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50063/50000 steps (100%) | 8509s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50064/50000 steps (100%) | 8509s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50065/50000 steps (100%) | 8509s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50066/50000 steps (100%) | 8509s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50067/50000 steps (100%) | 8509s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50068/50000 steps (100%) | 8509s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50069/50000 steps (100%) | 8510s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50070/50000 steps (100%) | 8510s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50071/50000 steps (100%) | 8510s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50072/50000 steps (100%) | 8510s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50073/50000 steps (100%) | 8510s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50074/50000 steps (100%) | 8510s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50075/50000 steps (100%) | 8511s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50076/50000 steps (100%) | 8511s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50077/50000 steps (100%) | 8511s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50078/50000 steps (100%) | 8511s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50079/50000 steps (100%) | 8511s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50080/50000 steps (100%) | 8511s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50081/50000 steps (100%) | 8511s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50082/50000 steps (100%) | 8512s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50083/50000 steps (100%) | 8512s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50084/50000 steps (100%) | 8512s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50085/50000 steps (100%) | 8512s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50086/50000 steps (100%) | 8512s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50087/50000 steps (100%) | 8512s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50088/50000 steps (100%) | 8513s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50089/50000 steps (100%) | 8513s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50090/50000 steps (100%) | 8513s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50091/50000 steps (100%) | 8513s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50092/50000 steps (100%) | 8513s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50093/50000 steps (100%) | 8513s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50094/50000 steps (100%) | 8514s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50095/50000 steps (100%) | 8514s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50096/50000 steps (100%) | 8514s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50097/50000 steps (100%) | 8514s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50098/50000 steps (100%) | 8514s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50099/50000 steps (100%) | 8514s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50100/50000 steps (100%) | 8515s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50101/50000 steps (100%) | 8515s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50102/50000 steps (100%) | 8515s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50103/50000 steps (100%) | 8515s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50104/50000 steps (100%) | 8515s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50105/50000 steps (100%) | 8515s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50106/50000 steps (100%) | 8516s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50107/50000 steps (100%) | 8516s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50108/50000 steps (100%) | 8516s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50109/50000 steps (100%) | 8516s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50110/50000 steps (100%) | 8516s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50111/50000 steps (100%) | 8516s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50112/50000 steps (100%) | 8516s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50113/50000 steps (100%) | 8517s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50114/50000 steps (100%) | 8517s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50115/50000 steps (100%) | 8517s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50116/50000 steps (100%) | 8517s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50117/50000 steps (100%) | 8517s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50118/50000 steps (100%) | 8517s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50119/50000 steps (100%) | 8518s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50120/50000 steps (100%) | 8518s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50121/50000 steps (100%) | 8518s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50122/50000 steps (100%) | 8518s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50123/50000 steps (100%) | 8518s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50124/50000 steps (100%) | 8518s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50125/50000 steps (100%) | 8519s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50126/50000 steps (100%) | 8519s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50127/50000 steps (100%) | 8519s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50128/50000 steps (100%) | 8519s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50129/50000 steps (100%) | 8519s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50130/50000 steps (100%) | 8519s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50131/50000 steps (100%) | 8520s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50132/50000 steps (100%) | 8520s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50133/50000 steps (100%) | 8520s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50134/50000 steps (100%) | 8520s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50135/50000 steps (100%) | 8520s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50136/50000 steps (100%) | 8520s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50137/50000 steps (100%) | 8520s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50138/50000 steps (100%) | 8521s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50139/50000 steps (100%) | 8521s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50140/50000 steps (100%) | 8521s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50141/50000 steps (100%) | 8521s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50142/50000 steps (100%) | 8521s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50143/50000 steps (100%) | 8521s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50144/50000 steps (100%) | 8522s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50145/50000 steps (100%) | 8522s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50146/50000 steps (100%) | 8522s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50147/50000 steps (100%) | 8522s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50148/50000 steps (100%) | 8522s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50149/50000 steps (100%) | 8522s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50150/50000 steps (100%) | 8523s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50151/50000 steps (100%) | 8523s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50152/50000 steps (100%) | 8523s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50153/50000 steps (100%) | 8523s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50154/50000 steps (100%) | 8523s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50155/50000 steps (100%) | 8523s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50156/50000 steps (100%) | 8524s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50157/50000 steps (100%) | 8524s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50158/50000 steps (100%) | 8524s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50159/50000 steps (100%) | 8524s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50160/50000 steps (100%) | 8524s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50161/50000 steps (100%) | 8524s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50162/50000 steps (100%) | 8525s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50163/50000 steps (100%) | 8525s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50164/50000 steps (100%) | 8525s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50165/50000 steps (100%) | 8525s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50166/50000 steps (100%) | 8525s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50167/50000 steps (100%) | 8525s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50168/50000 steps (100%) | 8526s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50169/50000 steps (100%) | 8526s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50170/50000 steps (100%) | 8526s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50171/50000 steps (100%) | 8526s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50172/50000 steps (100%) | 8526s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50173/50000 steps (100%) | 8526s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50174/50000 steps (100%) | 8527s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50175/50000 steps (100%) | 8527s decorridos | ETA ~0s (~0.0 min)
+[BC_PPO] 50176/50000 steps (100%) | 8527s decorridos | ETA ~0s (~0.0 min)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 38.1     |
+|    ep_rew_mean     | 27.5     |
+| time/              |          |
+|    fps             | 5        |
+|    iterations      | 49       |
+|    time_elapsed    | 8526     |
+|    total_timesteps | 50176    |
+---------------------------------
+Fine-tuning concluido em 142.12 minutos.
+BC (seed 9000): {'episodes': 20, 'mean_reward': 27.983036890282364, 'std_reward': 1.0694408369347486, 'mean_speed_kmh': 72.09274950470291, 'collision_rate_pct': 0.0, 'mean_episode_steps': 40.0}
+BC->PPO (seed 9000): {'episodes': 20, 'mean_reward': 27.983036890282364, 'std_reward': 1.0694408369347486, 'mean_speed_kmh': 72.09274950470291, 'collision_rate_pct': 0.0, 'mean_episode_steps': 40.0}
+Fine-tuning melhorou a recompensa sobre o BC? False
+Curva salva: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\AT\EX3\Item_b\resultados\main\curva_finetuning_bc_ppo.png
+Barras salvas: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\AT\EX3\Item_b\resultados\main\bc_vs_bc_ppo.png
+
+Tabela comparativa:
+{'modelo': 'BC', 'recompensa_media': 27.7608, 'taxa_colisao_pct': 0.0, 'velocidade_media_kmh': 72.093, 'tempo_treinamento_s': 0.47, 'complexidade': 'Baixa a moderada (supervisao e dataset)'}
+{'modelo': 'PPO', 'recompensa_media': 27.7608, 'taxa_colisao_pct': 0.0, 'velocidade_media_kmh': 72.093, 'tempo_treinamento_s': 40431.31, 'complexidade': 'Alta (interacao e otimizacao de politica)'}
+{'modelo': 'BC_PPO', 'recompensa_media': 27.983, 'taxa_colisao_pct': 0.0, 'velocidade_media_kmh': 72.093, 'tempo_treinamento_s': 'NA', 'complexidade': 'Alta (BC + 50k steps de RL)'}
+# Discussao: quando preferir BC, RL ou BC->RL?
+
+## Behavioral Cloning (BC)
+Preferivel quando ha um especialista confiavel e demonstrável (humano/perito),
+quando explorar online e perigoso/caro, ou como warm start rapido e barato.
+Limites: sofre de covariate shift (erros acumulam fora da distribuicao),
+imita inclusive vieses do especialista e nao otimiza a recompensa de seguranca
+diretamente. No TP3 Q3, o BC de regressao no MetaDrive ilustra esse papel.
+
+## RL (PPO/DQN)
+Preferivel quando existe simulador fiel e barato, recompensa bem especificada
+e necessidade de superar o especialista explorando contraexemplos. Limites:
+custo de interacao, instabilidade/sensibilidade a hiperparametros e risco de
+otimizar a recompensa errada (reward hacking) sem restricoes de seguranca.
+
+## Hibrido BC->PPO (fine-tuning, este item)
+Combina o arranque guiado do BC (bom ponto inicial, menos exploracao aleatoria)
+com o refinamento por recompensa do RL. E a escolha pratica em sistemas
+autonomos reais: pre-treina com dados humanos/frota, refina em simulador/
+track fechado com restricoes, e valida com metricas de seguranca antes de
+qualquer iteracao em via publica. A melhora aqui e empirica: deve ser
+demonstrada pelas metricas, nao pressuposta.
+
+AT EX3 Item B concluido em: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\AT\EX3\Item_b\resultados\main
+AT EX3 Item B concluido em: C:\Users\Usuario\Desktop\Veiculos_Autonomos_Robotica_Movel_26E4_4\AT\EX3\Item_b\resultados\main

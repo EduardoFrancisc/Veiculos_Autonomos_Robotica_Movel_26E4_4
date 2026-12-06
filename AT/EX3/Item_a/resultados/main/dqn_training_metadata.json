@@ -1,0 +1,9 @@
+{
+  "algorithm": "DQN",
+  "timesteps": 100000,
+  "training_seconds": 17621.15354680014,
+  "seed": 42,
+  "observation": "Kinematics(5,5)",
+  "actions": 5,
+  "device": "cpu"
+}

@@ -1,0 +1,9 @@
+{
+  "algorithm": "PPO",
+  "timesteps": 100000,
+  "training_seconds": 40431.30705150007,
+  "seed": 42,
+  "observation": "Kinematics(5,5)",
+  "actions": 5,
+  "device": "cpu"
+}

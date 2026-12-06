@@ -1,0 +1,4 @@
+modelo,recompensa_media,taxa_colisao_pct,velocidade_media_kmh,tempo_treinamento_s,complexidade
+BC,27.7608,0.0,72.093,0.47,Baixa a moderada (supervisao e dataset)
+PPO,27.7608,0.0,72.093,40431.31,Alta (interacao e otimizacao de politica)
+BC_PPO,27.983,0.0,72.093,8527.29,Alta (BC + 50k steps de RL)
